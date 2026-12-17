@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /design/
+
+Sitemap: https://paulaguillen.com.ar/sitemap.xml
